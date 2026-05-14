@@ -57,3 +57,5 @@ Nova Calcify was built with the philosophy that even the most basic tools should
 ---
 
 Developed with ✦ by Nova Designs.
+# Nova-Calcify
+A sleek and responsive calculator application with real-time results, keyboard support, and a futuristic premium interface.
