@@ -52,7 +52,7 @@ To experience Nova Calcify locally:
 
 ## ✦ Design Philosophy
 
-Nova Calcify was built with the philosophy that even the most basic tools should feel like premium products. By focusing on **micro-interactions**, **optical physics** (light/shadow), and **minimalist branding**, we've created a calculator that isn't just a utility, but a piece of digital craftsmanship.
+Nova Calcify was built with the philosophy that even the most basic tools should feel like premium products. By focusing on **micro-interactions**, **optical physics** (light/shadow), and **minimalist branding**, we've created a calculator that isn't just a utility, but a piece of digital craftmanship.
 
 ---
 
